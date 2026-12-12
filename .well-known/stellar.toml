@@ -1,9 +1,0 @@
-ACCOUNTS=["【アドレス】"]
-
-[[CURRENCIES]]
-code="AGIREX"
-issuer="【アドレス】"
-display_decimals=7
-name="Agirex"
-desc="Three claw marks in the shadows. Art & on-chain archive only."
-image="https://agirex.github.io/agirex.png"
